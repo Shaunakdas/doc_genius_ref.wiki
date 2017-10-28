@@ -12,3 +12,9 @@
 2. Input Text Methods
 3. API Call Methods(async)
 #### UI - render() method
+1. Styles imported from common/styles
+2. Colors imported from common/colors
+3. Components imported from components
+4. Images from common/images
+5. Basic Components from react-native
+6. Getting CurrentUser reducer as props from state using mapStateToProps
