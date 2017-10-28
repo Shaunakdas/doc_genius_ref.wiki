@@ -18,3 +18,4 @@
 4. Images from common/images
 5. Basic Components from react-native
 6. Getting CurrentUser reducer as props from state using mapStateToProps
+7. Trigger Action from /store/actions using mapDispatchToProps : dispatch(action)
