@@ -1,4 +1,4 @@
-Pages:-
+## Pages:-
 * FeedbackPage
 * ForgotPasswordPage
 * LandingPage
@@ -14,3 +14,8 @@ Pages:-
 
 Pending:-
 * PostsPage -> AnalyticsPage
+
+## Reducers
+* appState
+* currentUser
+* loginState
