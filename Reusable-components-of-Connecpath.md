@@ -1,5 +1,5 @@
 Pages:-
-* Feedback.js
+* FeedbackPage
 * ForgotPasswordPage
 * LandingPage
 * LoginPage
@@ -8,3 +8,9 @@ Pages:-
 * ProfilePage
 * SignupPage
 * WebPage
+* SelectionPage -> Sign Up Option Page
+* ForumPage -> HomePage
+* PostsPage -> GamesPage
+
+Pending:-
+* PostsPage -> AnalyticsPage
