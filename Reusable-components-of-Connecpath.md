@@ -11,11 +11,11 @@
 * SelectionPage -> Sign Up Option Page
 * ForumPage -> HomePage
 * PostsPage -> GamesPage
-
-Pending:-
 * PostsPage -> AnalyticsPage
 
 ## Reducers
-* appState
-* currentUser
-* loginState
+* appState :  SET_ROOT_NAVIGATION, REFRESH_PROFILE
+* currentUser : SET_LOGGED_IN_USER
+* loginState : LOGINSTATE_LOGGED_IN, LOGINSTATE_LOGGING_IN, SET_AUTH_TOKEN
+
+## 
