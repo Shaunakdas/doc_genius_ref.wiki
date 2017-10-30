@@ -19,4 +19,21 @@
 * loginState : LOGINSTATE_LOGGED_IN, LOGINSTATE_LOGGING_IN, SET_AUTH_TOKEN
 * Extras : APPSTATE_SIGNING_UP
 
-## 
+## Api.js
+
+* headers
+* buildError
+* buildQuery
+* jsonFetch
+
+## helper
+* capitalCase
+* getCurrentRouteName
+* validateEmail
+* getUserImage
+* saveData
+* getData
+* removeData
+
+## App.js
+* getNavigator 
