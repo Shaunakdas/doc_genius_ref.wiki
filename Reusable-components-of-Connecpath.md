@@ -36,4 +36,9 @@
 * removeData
 
 ## App.js
-* getNavigator 
+* getNavigator : 
+  1. HomePageNavigator = TabNavigator(GameNavigator, AnalyticsNavigator, ProfileNavigator)
+  2. MainNavigator = StackNavigator( HomePageNavigator, everything else)
+* componentDidMount()
+* componentWillUnMount()
+* 
