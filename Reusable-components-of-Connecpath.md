@@ -42,3 +42,12 @@
 * componentDidMount()
 * componentWillUnMount()
 * render()
+
+# New Pages
+## Sign Up Option Page
+* Replace goTo method to remove params parameter
+* Remove role params from onPress field on buttons
+
+## SignUpPage
+* Remove references to ROLE 
+* Remove keys to match SignUp page requirements
