@@ -63,5 +63,5 @@
 * email: '',
 * username: '',
 * password: '',
-* confirmPassword -> mobile_number
-* graduationYear: '',
+* confirmPassword
+* graduationYear -> mobile_number
