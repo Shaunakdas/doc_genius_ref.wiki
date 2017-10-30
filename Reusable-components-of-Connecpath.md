@@ -51,3 +51,17 @@
 ## SignUpPage
 * Remove references to ROLE 
 * Remove keys to match SignUp page requirements
+
+## SignUpFormPage
+### Field Changes
+* schoolCode: '',
+* counselorCode: '',
+* fullName -> firstName
+* fullName -> lastName
+* fullName -> sex
+* fullName -> date of birth
+* email: '',
+* username: '',
+* password: '',
+* confirmPassword -> mobile_number
+* graduationYear: '',
