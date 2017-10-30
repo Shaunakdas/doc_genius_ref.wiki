@@ -19,3 +19,15 @@
 5. Basic Components from react-native
 6. Getting CurrentUser reducer as props from state using mapStateToProps
 7. Trigger Action from /store/actions using mapDispatchToProps : dispatch(action)
+
+## Connecting Class to redux methods
+1. mapDispatchToProps for dispatching action
+2. mapStateToProps to get state values to props
+3. connect
+```
+export default connect(null, mapDispatchToProps)(SignupPage);
+```
+4. if no redux connecting need , export the class directly
+```
+export default class SignUpFormPage extends React.Component {
+```
