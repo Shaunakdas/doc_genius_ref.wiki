@@ -41,4 +41,4 @@
   2. MainNavigator = StackNavigator( HomePageNavigator, everything else)
 * componentDidMount()
 * componentWillUnMount()
-* 
+* render()
